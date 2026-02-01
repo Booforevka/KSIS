@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{654BFD57-CD70-4837-8980-73904C760437}|Client\\Client.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\Client\\Client.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{654BFD57-CD70-4837-8980-73904C760437}|Client\\Client.vcxproj|solutionrelative:Client\\Client.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17D4A102-2791-42D9-8212-92F2DBB71CBD}|Lab2\\Lab2.vcxproj|D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\Lab2\\server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{17D4A102-2791-42D9-8212-92F2DBB71CBD}|Lab2\\Lab2.vcxproj|solutionrelative:Lab2\\server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 262,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\Client\\Client.cpp",
+              "RelativeDocumentMoniker": "Client\\Client.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\Client\\Client.cpp",
+              "RelativeToolTip": "Client\\Client.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-30T08:31:29.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "server.cpp",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\Lab2\\server.cpp",
+              "RelativeDocumentMoniker": "Lab2\\server.cpp",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u043A\\\u041B\u0430\u0431\u044B\\\u041A\u0421\u0418\u0421\\Lab2\\Lab2\\server.cpp",
+              "RelativeToolTip": "Lab2\\server.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-30T07:58:55.058Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
